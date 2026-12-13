@@ -2,7 +2,7 @@
  "schema": 1,
  "gameVersion": "3.8.0",
  "dumpedAt": "2026-11-12T02:10:52.884Z",
- "builtAt": "2026-12-13T09:47:14.330Z",
+ "builtAt": "2026-12-13T12:57:41.324Z",
  "tables": {
   "AbnormalDamageConfig": {
    "rows": 100,
@@ -1028,8 +1028,8 @@
    "sha256": "a21d21f0b310b18e215cfc848600fac164059fcb8d8a3df37e2c514f1f944613"
   },
   "icons/manifest.json": {
-   "bytes": 67710,
-   "sha256": "51d655d8fb9126078082f945e1935124811f72b4209a16e4c67c75e97d77e0b3"
+   "bytes": 69396,
+   "sha256": "99b3fe73fdcf63f2e05f19482fd8732e3b0cc2409b089de1cfbde67b25bddba6"
   },
   "icons/bosses/401800000.png": {
    "bytes": 50142,
@@ -1070,6 +1070,50 @@
   "icons/bosses/676750008_portrait.png": {
    "bytes": 737911,
    "sha256": "a6cd442e4cdd0fdbfffdc2125fe3b4302a11e129f82f34c619d91389c7c4e417"
+  },
+  "icons/bosses/buff14.png": {
+   "bytes": 4797,
+   "sha256": "01c7c67d4893d23a23e2f887f66ac744f1412e5306b28f4209d8f0952f4a7398"
+  },
+  "icons/bosses/buff74.png": {
+   "bytes": 2562,
+   "sha256": "a4c10a37dffb80555ae5fae224169069fa9c49fa237ab919711c0e96e3242e95"
+  },
+  "icons/bosses/buff75.png": {
+   "bytes": 2562,
+   "sha256": "a4c10a37dffb80555ae5fae224169069fa9c49fa237ab919711c0e96e3242e95"
+  },
+  "icons/bosses/buff76.png": {
+   "bytes": 2562,
+   "sha256": "a4c10a37dffb80555ae5fae224169069fa9c49fa237ab919711c0e96e3242e95"
+  },
+  "icons/bosses/buff77.png": {
+   "bytes": 2562,
+   "sha256": "a4c10a37dffb80555ae5fae224169069fa9c49fa237ab919711c0e96e3242e95"
+  },
+  "icons/bosses/buff78.png": {
+   "bytes": 4797,
+   "sha256": "01c7c67d4893d23a23e2f887f66ac744f1412e5306b28f4209d8f0952f4a7398"
+  },
+  "icons/bosses/buff79.png": {
+   "bytes": 4797,
+   "sha256": "01c7c67d4893d23a23e2f887f66ac744f1412e5306b28f4209d8f0952f4a7398"
+  },
+  "icons/bosses/buff80.png": {
+   "bytes": 4797,
+   "sha256": "01c7c67d4893d23a23e2f887f66ac744f1412e5306b28f4209d8f0952f4a7398"
+  },
+  "icons/bosses/buff81.png": {
+   "bytes": 3409,
+   "sha256": "3e51bc7013f3f83e1b0c14649a5fd17eaeb3821e4765daadb5ae9fa37bc8a692"
+  },
+  "icons/bosses/buff82.png": {
+   "bytes": 3409,
+   "sha256": "3e51bc7013f3f83e1b0c14649a5fd17eaeb3821e4765daadb5ae9fa37bc8a692"
+  },
+  "icons/bosses/buff9.png": {
+   "bytes": 2562,
+   "sha256": "a4c10a37dffb80555ae5fae224169069fa9c49fa237ab919711c0e96e3242e95"
   },
   "icons/brand/bgS1.png": {
    "bytes": 2072178,
@@ -2322,6 +2366,50 @@
   "icons/elements/6_128.png": {
    "bytes": 4038,
    "sha256": "de78523e3d43ee1bc7f9a191c97753a56fbc5b3178b9c4ca99a0e41eb238fed0"
+  },
+  "icons/medals/A.png": {
+   "bytes": 8896,
+   "sha256": "a63aea120b2e0727e5299182cb986e63d607711ad28721ce3736a76511dd80b3"
+  },
+  "icons/medals/B.png": {
+   "bytes": 8126,
+   "sha256": "c1cae1a3e5bcb6be0918afc5948495616d7d99a23ba09a2ca42daacb1f49e6e9"
+  },
+  "icons/medals/KingColor.png": {
+   "bytes": 13640,
+   "sha256": "17183d28696d0ea3f8757c19c28f39569ed2adba30a26fba00549833bba045fa"
+  },
+  "icons/medals/KingGold.png": {
+   "bytes": 10675,
+   "sha256": "7089e3f83a46d94d7770ed58bd9352cabba6639ca0535dbf33ac863e471d8815"
+  },
+  "icons/medals/S.png": {
+   "bytes": 9180,
+   "sha256": "f66e23bd6be7ac8d6f480dfaf229a82b0e3261bfb98eb140425e0f8ffd1e09f6"
+  },
+  "icons/medals/SS.png": {
+   "bytes": 11209,
+   "sha256": "7e42e255602e44d05353b7b40f438613714f27f1b275103afd74e58b28bc7fd1"
+  },
+  "icons/medals/SSS.png": {
+   "bytes": 12358,
+   "sha256": "0d01c06cabf49c575022f12f0dd4e18edc0d1dab698a19c6488189353dacdfbc"
+  },
+  "icons/medals/bgA.png": {
+   "bytes": 18892,
+   "sha256": "9d4032f45ef39bad79f78b90d3f56ff19199b3f1d49396b977ec076157a656f5"
+  },
+  "icons/medals/bgB.png": {
+   "bytes": 19393,
+   "sha256": "e9d15ec57345e6570f3a2a53a9321bd29b9b77154c33a848ee7fffc111276be9"
+  },
+  "icons/medals/bgC.png": {
+   "bytes": 18857,
+   "sha256": "649d29a14e5012518c28362384f4354fb0ec9ded37ba0c17d8fcbaf28410993a"
+  },
+  "icons/medals/bgD.png": {
+   "bytes": 18886,
+   "sha256": "7e0b92163882dceb632bb53238101cc00bb6a9d4159bed5297b2cfbc64062018"
   },
   "icons/roles/1102_art.png": {
    "bytes": 145215,
@@ -6174,6 +6262,38 @@
   "icons/stats/9.png": {
    "bytes": 9405,
    "sha256": "ec41caf771cc96ce9caff542c4a3d2456f44579fd5d65b17355d8f38bdef01b7"
+  },
+  "icons/ui/chain.png": {
+   "bytes": 5534,
+   "sha256": "bc4937d91f7831ba55a6ff4f2a3df03b84693232ff4f64db043db4ee07a9f40b"
+  },
+  "icons/ui/cost1.png": {
+   "bytes": 1489,
+   "sha256": "0db5e3c8da0ada521d23bd7110c554470d2a3d1803a5a79a3e1f9353d92d18e0"
+  },
+  "icons/ui/cost3.png": {
+   "bytes": 2206,
+   "sha256": "e426304afc2e068da8d463ae628c4314c2b07fe0d5cf1a92d3bba9674bacfd03"
+  },
+  "icons/ui/cost4.png": {
+   "bytes": 1676,
+   "sha256": "6629e2f06de722d7cd4cc466e17da165f81c14c3c1b81c4c8479c0a7a849b974"
+  },
+  "icons/ui/navRoster.png": {
+   "bytes": 8931,
+   "sha256": "ff346351f0b33d06a62ea78297136008558feca3e98c81b99408e897ee15a580"
+  },
+  "icons/ui/navTeam.png": {
+   "bytes": 5703,
+   "sha256": "cc7aa68f88138750ba3e840e10193e3fdbc707ab9fd6028ffbcbbc340e332186"
+  },
+  "icons/ui/tabEcho.png": {
+   "bytes": 3980,
+   "sha256": "f8d1aeb9bed9598f97f4f39f2e931e2018e31f39df2bf311ff4289fb1ff47521"
+  },
+  "icons/ui/tabWeapon.png": {
+   "bytes": 4626,
+   "sha256": "b883d3d1002c53fc68e9bfcf0259772c4c5a6a106bc89902020d3b2d7f730b26"
   },
   "icons/weaponTypes/1.png": {
    "bytes": 3507,
