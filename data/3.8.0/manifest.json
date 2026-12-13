@@ -2,7 +2,7 @@
  "schema": 1,
  "gameVersion": "3.8.0",
  "dumpedAt": "2026-11-12T02:10:52.884Z",
- "builtAt": "2026-12-05T10:52:17.866Z",
+ "builtAt": "2026-12-13T09:47:14.330Z",
  "tables": {
   "AbnormalDamageConfig": {
    "rows": 100,
@@ -1028,28 +1028,48 @@
    "sha256": "a21d21f0b310b18e215cfc848600fac164059fcb8d8a3df37e2c514f1f944613"
   },
   "icons/manifest.json": {
-   "bytes": 67495,
-   "sha256": "a498236363218fb1d9eec87edd5d636920fcd5163fe390d1aa96b3ed54607f4a"
+   "bytes": 67710,
+   "sha256": "51d655d8fb9126078082f945e1935124811f72b4209a16e4c67c75e97d77e0b3"
   },
   "icons/bosses/401800000.png": {
    "bytes": 50142,
    "sha256": "96efc46b2afe469e188e901f7ed7a4b5e1d0d7fa522104dfe95ecf8c4afdbdc6"
   },
+  "icons/bosses/401800000_portrait.png": {
+   "bytes": 282791,
+   "sha256": "1d5d7d5b8687d2f0bcfe5b7c6b27a3c8a09855537593ec9a4fb793fbf71e4bd5"
+  },
   "icons/bosses/607750002.png": {
    "bytes": 60555,
    "sha256": "a1710c798fd3f3fc690d8d3acb8a54f453b64408ca2eac5b3c2dcb20cea191dc"
+  },
+  "icons/bosses/607750002_portrait.png": {
+   "bytes": 518694,
+   "sha256": "4c44bb12768ca4944d6552a5b3031a5884d86df6353e7a806aa752257501f5f0"
   },
   "icons/bosses/650000041.png": {
    "bytes": 78289,
    "sha256": "b10541711e97e5d996959cc1b23ff7d1a3b115fee53e9d1df10e81ae084b222d"
   },
+  "icons/bosses/650000041_portrait.png": {
+   "bytes": 598008,
+   "sha256": "d6b7700b6688f829a01db50d7144ae3740906103869c6723336af0b2c7bba19c"
+  },
   "icons/bosses/665700003.png": {
    "bytes": 46427,
    "sha256": "6f0669fb4302e1be89307f2203b729ab6f52cdfe7336c1d1652b5963d19e4b6b"
   },
+  "icons/bosses/665700003_portrait.png": {
+   "bytes": 394470,
+   "sha256": "52bbb9ddc9a35eb13fa17a1bd115c011ab5cac67c11fe4cea72c47e3aeec71a6"
+  },
   "icons/bosses/676750008.png": {
    "bytes": 61244,
    "sha256": "e39fa70081d759e1a18332b44e98ac36034ba64ac3042cf7c76ce8b59de54844"
+  },
+  "icons/bosses/676750008_portrait.png": {
+   "bytes": 737911,
+   "sha256": "a6cd442e4cdd0fdbfffdc2125fe3b4302a11e129f82f34c619d91389c7c4e417"
   },
   "icons/brand/bgS1.png": {
    "bytes": 2072178,
