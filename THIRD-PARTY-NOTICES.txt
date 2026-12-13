@@ -1,4 +1,4 @@
-Endstate Matrix Advisor runs Riley Calcs' calculation code in riley.worker.js.
+Matrix Scout runs Riley Calcs' calculation code in riley.worker.js.
 
 Riley Calcs (wuwa_calc) - https://github.com/riley31415/wuwa_calc
 commit 929462009139a208d3a3d8cdd8ed88a1adef0d6a
