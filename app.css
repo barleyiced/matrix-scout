@@ -937,6 +937,12 @@ main:has(.bld-page) { padding: 18px 20px; }
 .chr-tools-row { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
 .chr-tools input.text { flex: 1 1 200px; max-width: 320px; }
 
+.chr-confirm { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; padding: 10px 14px; background: color-mix(in srgb, var(--bad) 8%, #0d0e11); border: 1px solid color-mix(in srgb, var(--bad) 45%, transparent); }
+.chr-confirm p { flex: 1 1 320px; margin: 0; font-size: 13.5px; line-height: 1.45; color: var(--text-2); }
+.chr-confirm-b { display: flex; gap: 6px; }
+@media (max-width: 760px) { .chr-confirm-b { width: 100%; } .chr-confirm-b .btn { flex: 1; justify-content: center; min-height: 40px; } }
+@media (forced-colors: active) { .chr-confirm { border-color: CanvasText; } }
+
 .chr-more > summary { list-style: none; width: fit-content; }
 .chr-more > summary::-webkit-details-marker { display: none; }
 .chr-more > summary svg { width: 15px; height: 15px; }
