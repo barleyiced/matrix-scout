@@ -1,7 +1,7 @@
 Matrix Scout runs Riley Calcs' calculation code in riley.worker.js.
 
 Riley Calcs (wuwa_calc) - https://github.com/riley31415/wuwa_calc
-commit 4c8b3aba388239f4dcb5b55d3f2730226d16b44b
+commit 24713989ea2c32703dd223d506b19bf1bc0e6360
 License: ISC, as declared in its package.json.
 
 ISC License
