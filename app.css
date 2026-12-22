@@ -1649,6 +1649,8 @@ select.select { max-width: 100%; min-width: 0; }
 }
 
 .ci-from { display: flex; flex-direction: column; gap: 4px; padding-top: 12px; border-top: 1px solid var(--line); }
+
+.ci-suits { font-size: 13px; font-weight: 600; }
 .ci-from-line { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 2px; margin: 0; }
 .ci-from-v { font-family: var(--display); font-size: 22px; font-weight: 700; line-height: 1.15; color: var(--good); font-variant-numeric: tabular-nums; }
 .ci-from-u { font-size: 13px; color: #b9bcc4; white-space: pre; }

@@ -2,7 +2,7 @@
  "schema": 1,
  "gameVersion": "4.0.0",
  "dumpedAt": "2026-12-22T02:45:37.217Z",
- "builtAt": "2026-12-22T07:03:52.209Z",
+ "builtAt": "2026-12-22T13:37:29.876Z",
  "tables": {
   "AbnormalDamageConfig": {
    "rows": 100,
