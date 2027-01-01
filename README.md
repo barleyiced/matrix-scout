@@ -6,8 +6,9 @@ Plan your Endstate Matrix runs in Wuthering Waves: which teams to bring, how to 
 
 - It runs in your browser. Nothing to install.
 - Your profiles are saved in your browser only. Export a profile to move it to another browser.
-- Damage, team plans and builds come from [Riley Calcs](https://riley31415.github.io/wuwa_calc/). Its calculation code ships with the site under
-  the ISC License: see [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).
+- Damage, team plans and builds come from [Phrololab](https://phrololab.com/). Its calculation code ships with the site under
+  the [PolyForm Shield License 1.0.0](https://polyformproject.org/licenses/shield/1.0.0): see
+  [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).
 
 This repository holds the built site that GitHub Pages serves.
 

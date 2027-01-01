@@ -2,7 +2,7 @@
  "schema": 1,
  "gameVersion": "4.0.0",
  "dumpedAt": "2026-12-22T02:45:37.217Z",
- "builtAt": "2026-12-22T13:37:29.876Z",
+ "builtAt": "2026-12-31T14:59:59.112Z",
  "tables": {
   "AbnormalDamageConfig": {
    "rows": 100,
@@ -2558,8 +2558,8 @@
    "sha256": "7e0b92163882dceb632bb53238101cc00bb6a9d4159bed5297b2cfbc64062018"
   },
   "icons/roles/1102_art.png": {
-   "bytes": 145215,
-   "sha256": "0829550caefd573718417b5cb26baa48935f2d946e4ba8facff7acf54961a722"
+   "bytes": 414095,
+   "sha256": "5583a1aab2d856c889a68094da8a17bceecf3a467f34e200d53e9a90b91f7efe"
   },
   "icons/roles/1102_card.png": {
    "bytes": 57001,
@@ -2574,8 +2574,8 @@
    "sha256": "4cefe7f6aa9b6a0b053eb4e3e67e08713f40845d297753e42b8714b70d7e91d1"
   },
   "icons/roles/1103_art.png": {
-   "bytes": 165934,
-   "sha256": "85b169f4942c01495d76b6a1f9ea7783854cdad6aaff0192ce24c27016e1d0c6"
+   "bytes": 457385,
+   "sha256": "4a455303bab1d744e2bcf4597ba3f481f87676334116868d88182c2adfa77249"
   },
   "icons/roles/1103_card.png": {
    "bytes": 54873,
@@ -2590,8 +2590,8 @@
    "sha256": "6c26b14c57d2e7f42cceee406a089aea017a6f80093f5a91a4ebdf0ccd1f5e34"
   },
   "icons/roles/1104_art.png": {
-   "bytes": 213239,
-   "sha256": "667a6376415f28f5f02b07504bebc3fe2c31c9aad73bfc423a3bc04994723bfa"
+   "bytes": 655734,
+   "sha256": "6c8e1d4fe41967a2a81b5adabe50036adfc8d7fa3c2af70307d027e323d50c92"
   },
   "icons/roles/1104_card.png": {
    "bytes": 53982,
@@ -2606,8 +2606,8 @@
    "sha256": "f6d047ca4f2a415118f2307d447739bf8b94fe5539a46a1a8b58b054318f6835"
   },
   "icons/roles/1105_art.png": {
-   "bytes": 240078,
-   "sha256": "d16ab9202f07cba5a817da1bf0a58f4e4417037112eb7501ee5e5c244b314d0e"
+   "bytes": 722913,
+   "sha256": "25ef560b9361f2b9a145c1306c3ef36f775f13324fc1b59277ec71a1412edd5b"
   },
   "icons/roles/1105_card.png": {
    "bytes": 53013,
@@ -2622,8 +2622,8 @@
    "sha256": "9bf8b2bbe3841d6b2baace24465b3e1ea36b0bdc9a7f30cc821725b8aae9830b"
   },
   "icons/roles/1106_art.png": {
-   "bytes": 133744,
-   "sha256": "22845e52e07d055df5f96d6f77c1c1c17126aa256a00a056f5c9f876d86eeb58"
+   "bytes": 410502,
+   "sha256": "c235f70576daa17b3e95f979654173df2a7eaf2f8cd3ccf8c222e7c24eabee2a"
   },
   "icons/roles/1106_card.png": {
    "bytes": 48255,
@@ -2638,8 +2638,8 @@
    "sha256": "1a24f0ab2297253b967107e40cc6bf9fb9e6d6b9c4bccd2c452284d782bb7a4f"
   },
   "icons/roles/1107_art.png": {
-   "bytes": 246250,
-   "sha256": "27ef91f437a3caa3e71188706e7e69b5f72491066fe2e10ffaa17c28066e25e6"
+   "bytes": 744353,
+   "sha256": "92c13dc205428cc5b3ba4b62a712c67728c4ec97ac9265a5a03e60eea2e0ab92"
   },
   "icons/roles/1107_card.png": {
    "bytes": 51313,
@@ -2654,8 +2654,8 @@
    "sha256": "68508178534c57f910572856d311820af0f3c635e76a65ea55086be3f3be9965"
   },
   "icons/roles/1108_art.png": {
-   "bytes": 239450,
-   "sha256": "ba844a1153e27e4eaf3da4061053d30b9a36bd722174804873c79e6714b3fc7f"
+   "bytes": 682441,
+   "sha256": "dcb7bd803441de61e55d46aef2e5c011530d6a63c06cedca561504ffae8e0779"
   },
   "icons/roles/1108_card.png": {
    "bytes": 55636,
@@ -2670,8 +2670,8 @@
    "sha256": "28e48a3320b90d0fc5c72ebf6a9665b4d164ddaeae1e6cf458bad37e08d64034"
   },
   "icons/roles/1109_art.png": {
-   "bytes": 278163,
-   "sha256": "679bce7b795db7c97f93fa6acf6c98eb2fc4d873e57bca24a15c10544d652544"
+   "bytes": 851304,
+   "sha256": "d678cac6d91b70b7af2f5e9e90d18567e6ac0f0265a3db99d741bb8a817573a3"
   },
   "icons/roles/1109_card.png": {
    "bytes": 54395,
@@ -2686,8 +2686,8 @@
    "sha256": "aa4a91fa1136219211f297cf9bb3b2a5b4b3b2a1f7041cf62be5af8101c80ac3"
   },
   "icons/roles/1110_art.png": {
-   "bytes": 227468,
-   "sha256": "fa9fe0711bdd85dae1a03b89bd3af91f4d154da97cc599df0606adb33a93943b"
+   "bytes": 658268,
+   "sha256": "de7cee7f9224409b9bbe1120aa7953e11a7d78a96948fc85f880c2541c8ef471"
   },
   "icons/roles/1110_card.png": {
    "bytes": 55978,
@@ -2702,8 +2702,8 @@
    "sha256": "dbc73b39532960140f83037d85d7a15c2d1327199c19e75fc0366d708dc72afa"
   },
   "icons/roles/1202_art.png": {
-   "bytes": 172407,
-   "sha256": "aea511b7dad20d9568cd0b98d6929ff6dfde9234638dc9b6a1b5c1a49511675e"
+   "bytes": 489996,
+   "sha256": "171225cd620aabc1f71c941b387f5fcc3e655ace3ad1930d5ddc2fe4f34ad4fa"
   },
   "icons/roles/1202_card.png": {
    "bytes": 50117,
@@ -2718,8 +2718,8 @@
    "sha256": "c95b18d8f5dadf3bbf0ef6b6eae40c51318753807a1d305fb0c971a4d77c554e"
   },
   "icons/roles/1203_art.png": {
-   "bytes": 199328,
-   "sha256": "1dab28b1e639e62a1c62b663e8e4554dc0ba849347bdb24c7718b7a668fbb315"
+   "bytes": 561871,
+   "sha256": "6f2543f45000feffe463996b388b98b3ee5ed40480d0a83cdfa7d140fde7be64"
   },
   "icons/roles/1203_card.png": {
    "bytes": 50243,
@@ -2734,8 +2734,8 @@
    "sha256": "fb662070ccceea1e7718e6240df2c6fd294aa9048996861307f776ed513b60e6"
   },
   "icons/roles/1204_art.png": {
-   "bytes": 208542,
-   "sha256": "4d03c6a0555f600192102e90cff5da9c25589f737942cf9bf33747f82a62b919"
+   "bytes": 613788,
+   "sha256": "c693e8e05c815550041d494fe08f9506d0b3032c084ae3d316a278134bf5a550"
   },
   "icons/roles/1204_card.png": {
    "bytes": 56699,
@@ -2750,8 +2750,8 @@
    "sha256": "13dd9edf2e3d56318922aad59e6730a441dc3efbdb7bf6e24e1797663d75520f"
   },
   "icons/roles/1205_art.png": {
-   "bytes": 213654,
-   "sha256": "121bcd44b60a5d93f170e900cf26fc8598bb36f182546da5ffb2de3a122f0cfe"
+   "bytes": 628632,
+   "sha256": "fc142aab8edf4f3b43b914810d35912959e28e7ad3d626926a33c78df39448ec"
   },
   "icons/roles/1205_card.png": {
    "bytes": 60867,
@@ -2766,8 +2766,8 @@
    "sha256": "14c596534499e9759d6f1b00f72518bf5a580f3eb08ecb42ac9eefbdf9e415e4"
   },
   "icons/roles/1206_art.png": {
-   "bytes": 283319,
-   "sha256": "00b9eb168e2233980ad0f72ea20db0f589f7642fe2cf0e474abc185650d1b496"
+   "bytes": 877658,
+   "sha256": "3fe2766f71c00f754bdc84ca1a5702076a7db963bf3141036e26ddb8cf61a51c"
   },
   "icons/roles/1206_card.png": {
    "bytes": 56748,
@@ -2782,8 +2782,8 @@
    "sha256": "86ae504acf4a7f5838fe54ed1c7ece8e7669568ed55d5463ba20394fd1dcf971"
   },
   "icons/roles/1207_art.png": {
-   "bytes": 253492,
-   "sha256": "4f384d761bac5044889549a524a19dddca2bfe8a1dc529356183396c3b7053ff"
+   "bytes": 735986,
+   "sha256": "bd4fee804f064ab6dfda4948649b5d2376fd16e3cb3f934b5d53a176db6e7956"
   },
   "icons/roles/1207_card.png": {
    "bytes": 52328,
@@ -2798,8 +2798,8 @@
    "sha256": "a73a17e7996685ff235dccc163034a394ef987b2bd5a9982224aae52e76c31fa"
   },
   "icons/roles/1208_art.png": {
-   "bytes": 216939,
-   "sha256": "91acc7097118a97f491b6467ed970aba479994956745a4336140b311f484baa2"
+   "bytes": 658119,
+   "sha256": "f3da8b2322f07b65e793716df3499f0f24c1fcdbe710bf58a63d3911d36f1bfd"
   },
   "icons/roles/1208_card.png": {
    "bytes": 56400,
@@ -2814,8 +2814,8 @@
    "sha256": "f360c0cc9b0957860af46e5895fad9992d33378ecfccfc510bf343c9362bc28d"
   },
   "icons/roles/1209_art.png": {
-   "bytes": 241980,
-   "sha256": "e8a76fae07ac26369eb50d301831e3c04d0f60f58c0db4fc8209740371192d5f"
+   "bytes": 774339,
+   "sha256": "9d668756a0575178f5114af56abe6f0b8752aa35fa049b02d3fafdf92646d4f8"
   },
   "icons/roles/1209_card.png": {
    "bytes": 45796,
@@ -2830,8 +2830,8 @@
    "sha256": "2d7a7dd90cd3be877c5de97fae7d847b35e60aaf93773ac12d581d9b2dfb9e39"
   },
   "icons/roles/1210_art.png": {
-   "bytes": 244818,
-   "sha256": "df3ff3b2cc23e31fd552be37d40626893c51557f05be803f116fa77dab0fb429"
+   "bytes": 737481,
+   "sha256": "0c468a53977c065722beb0bee0527fc57ec16e7871f6b8e45f0b05e6390a5664"
   },
   "icons/roles/1210_card.png": {
    "bytes": 46859,
@@ -2846,8 +2846,8 @@
    "sha256": "cdec87a543457022a9ea277e649f1d0d4d80815c41cbb0a854636f0f2818322d"
   },
   "icons/roles/1211_art.png": {
-   "bytes": 283797,
-   "sha256": "4f6ad74c9cc17ef9752cf5b0e0605794fe66158b1a3d21f6fa3d8d349f248cbc"
+   "bytes": 882978,
+   "sha256": "12c8976867db1f2130623a598252944268c452a91d31c3a8e94879dd01f933c8"
   },
   "icons/roles/1211_card.png": {
    "bytes": 61264,
@@ -2862,8 +2862,8 @@
    "sha256": "5887e5f143aa017df5d250c39eb421c614300ca325243903a8ebdab0820a114b"
   },
   "icons/roles/1212_art.png": {
-   "bytes": 257855,
-   "sha256": "181a15d16929a3dd350740bd59d29c1d4054dc96122d151def506e3b1d8541dd"
+   "bytes": 767959,
+   "sha256": "6e984431eb09a441ce6a18ef310cbe3d51eaf9df0257aa3aa7e81861b99d4f85"
   },
   "icons/roles/1212_card.png": {
    "bytes": 50921,
@@ -2878,8 +2878,8 @@
    "sha256": "22953814f89b052e1084a68183ec9ec48767d74c1e23b580ab534720153259bd"
   },
   "icons/roles/1213_art.png": {
-   "bytes": 277058,
-   "sha256": "7ea843380f3d5a696f56acd572fad178046baedf967a5ad469bb071250b4fe0a"
+   "bytes": 809456,
+   "sha256": "58e662852d9379cf01ba9e3b1b9a38dcd1ee474d1b278862f42fb6d98ecafc30"
   },
   "icons/roles/1213_card.png": {
    "bytes": 60163,
@@ -2894,8 +2894,8 @@
    "sha256": "a9945caac04becd29f95c98918c7fdc13e51b987de38d0d0362edec72084559a"
   },
   "icons/roles/1301_art.png": {
-   "bytes": 207663,
-   "sha256": "822564ff626c157971db27698e32a212d6c22788f87f71d6a007e97d0773ec27"
+   "bytes": 617195,
+   "sha256": "1ae649c5673425ab6940e5799ccb91fc9305122b1f184b5b214e432df8ace8dd"
   },
   "icons/roles/1301_card.png": {
    "bytes": 51356,
@@ -2910,8 +2910,8 @@
    "sha256": "a9d062a9597c53cd502a177c10bd4aea2f66a8f08c366d4a0cf4599f25c5636c"
   },
   "icons/roles/1302_art.png": {
-   "bytes": 232575,
-   "sha256": "afbc181c66bbec3743dd487276d4632a491d67a42a14e638a0661264ca4f5cbd"
+   "bytes": 706527,
+   "sha256": "2fc09b57e986b874d1c7a6e4c0f4cdcb0aebf9a8c85135d82cd789d1350f9733"
   },
   "icons/roles/1302_card.png": {
    "bytes": 54059,
@@ -2926,8 +2926,8 @@
    "sha256": "b22370d05a253e451cde4fe8fc5457d8ad7be67ffd03a3d5983a4ee1f2855485"
   },
   "icons/roles/1303_art.png": {
-   "bytes": 166807,
-   "sha256": "124d7c532627438d191d99d810b3444b6f4fdf6a235ad768543f984e5f8bb11a"
+   "bytes": 498607,
+   "sha256": "a6167d5ee9d3c51b54dc843421df2fa8a17a75d30599d90aec9a7c7b68da0ead"
   },
   "icons/roles/1303_card.png": {
    "bytes": 42134,
@@ -2942,8 +2942,8 @@
    "sha256": "a21d139c66631126b0d6440273325c9277590a96bad3defd7d8d184177f93ac0"
   },
   "icons/roles/1304_art.png": {
-   "bytes": 197493,
-   "sha256": "430942e6a2248dbce5aa6106c187b480b131d9327fd561e798589ebc40c008f8"
+   "bytes": 612091,
+   "sha256": "af724dbc8d1a37d1f1a1d4d19b859332742141e244b0ef846848221236c349ea"
   },
   "icons/roles/1304_card.png": {
    "bytes": 42137,
@@ -2958,8 +2958,8 @@
    "sha256": "fad4ce20f19e81db256d703ec104c854917144864ed7669c5cf554365897d30d"
   },
   "icons/roles/1305_art.png": {
-   "bytes": 184556,
-   "sha256": "8b9f5be999988239317e678d537e4cc21e834b44dd8d63acbe03f7a2cfd9b9ec"
+   "bytes": 533534,
+   "sha256": "a67b8e303d6d713c16216d1120b93ea7d1f319565058dd7e6d804ddf1f4253b3"
   },
   "icons/roles/1305_card.png": {
    "bytes": 33694,
@@ -2974,8 +2974,8 @@
    "sha256": "8174fffcca41e85441ca6ec6cf5f29223c5240aaf857bce04e34ce4068cd3f76"
   },
   "icons/roles/1306_art.png": {
-   "bytes": 295829,
-   "sha256": "193f7ebec66ee1ce47213c7c0028089d7bfa8ef1b93aec53d9a3e66c7dbc4d0e"
+   "bytes": 874968,
+   "sha256": "c7c0985037cdbdd1431080b3abbdad571cb805c80b13b9bfe3359d8d28d8d429"
   },
   "icons/roles/1306_card.png": {
    "bytes": 41708,
@@ -2990,8 +2990,8 @@
    "sha256": "992a6112a6a259f1f96ed1d67bee137e7b7ad514863a9eccd0a068358ecae220"
   },
   "icons/roles/1307_art.png": {
-   "bytes": 192999,
-   "sha256": "236ca0cde65ba11ea62061e6c95890c68463bb81f49991ea7f5349400858e8c5"
+   "bytes": 601306,
+   "sha256": "5cf2c8cb0c8d84bbe8b0cde6b9ff2e3078cf0312a25b7eb41146b2ab427a807a"
   },
   "icons/roles/1307_card.png": {
    "bytes": 44135,
@@ -3006,8 +3006,8 @@
    "sha256": "972b6e6149d013eafd2982d9d5e0d8b6a924aa590abd417729b2a9d148f591ba"
   },
   "icons/roles/1308_art.png": {
-   "bytes": 227341,
-   "sha256": "30a33005be0177d7e1181b29f31e0c215fc5c584d993e7429814f6d252297dbc"
+   "bytes": 696738,
+   "sha256": "16659fa4f76da8bb88b5d60533d8036310fa292fc4c9134f8bcd10ac091fcb61"
   },
   "icons/roles/1308_card.png": {
    "bytes": 54271,
@@ -3022,8 +3022,8 @@
    "sha256": "5a5c6652cd6500651e4b3ff04a3732b98fa4b573519f6e01134270c4dfc9d309"
   },
   "icons/roles/1309_art.png": {
-   "bytes": 180927,
-   "sha256": "596721a34d7027337b537e76051305333345d13b44fb500cca5355da31a82182"
+   "bytes": 523134,
+   "sha256": "a78af9f1273e8f329e4e75c80c090beea7389f0af4caf0dffa15c14ab2109271"
   },
   "icons/roles/1309_card.png": {
    "bytes": 43391,
@@ -3038,8 +3038,8 @@
    "sha256": "1fcb421046b290096efe1d41aeefd56ba5ce9b0dfc702437ddbbc31690749239"
   },
   "icons/roles/1311_art.png": {
-   "bytes": 272563,
-   "sha256": "f146cb79c385e354503b306af70ed401cfc117d9c193fdbef56d2a5954f09b37"
+   "bytes": 766240,
+   "sha256": "9cf3fb7b48ea49443910f0cc0f0da5a9f74838b45d7059b97cd3dcb8752160ff"
   },
   "icons/roles/1311_card.png": {
    "bytes": 53911,
@@ -3054,8 +3054,8 @@
    "sha256": "1c19710a5864bb5bf1e7c53c42ff8fcd1c491662cd73aaf5fc2723fa0a77ed29"
   },
   "icons/roles/1312_art.png": {
-   "bytes": 352143,
-   "sha256": "15d5e28bc32f83308fd7cb1d9599eb5a3b94caa9fb60d96b7d3cdf6290fc836a"
+   "bytes": 1078892,
+   "sha256": "7504c2dd9ff5244ac518d220991f3c0dd7c17198164e03565fbda7b85321a957"
   },
   "icons/roles/1312_card.png": {
    "bytes": 49621,
@@ -3070,8 +3070,8 @@
    "sha256": "411757b7b1e6e6a2ff7eef8169e18f8255dcd707aa331e8580c25896a4815830"
   },
   "icons/roles/1402_art.png": {
-   "bytes": 197777,
-   "sha256": "501ada79380db63f9b9feec370ce859033fe33642e45c0c2b386d62d03599ae2"
+   "bytes": 591429,
+   "sha256": "d7c7c043864ac58872be4a3a5b16d658a3404b5d4efc22fb3dd4d5519aa7b7bb"
   },
   "icons/roles/1402_card.png": {
    "bytes": 48481,
@@ -3086,8 +3086,8 @@
    "sha256": "cee9d294bde8bad11fedd719e1a1c7f08e2eabcd0d33aa41497fa61c585c1505"
   },
   "icons/roles/1403_art.png": {
-   "bytes": 197375,
-   "sha256": "b6c6a51bae2b7465da476a95564f8a97e663e9316cc85dc1e446e6be7eabe864"
+   "bytes": 520971,
+   "sha256": "9ae23b118ff5c5b1b58fa8b1ae9ab95207c87ef71e4ae3b50c35993d721b17bb"
   },
   "icons/roles/1403_card.png": {
    "bytes": 54170,
@@ -3102,8 +3102,8 @@
    "sha256": "1a073fcd17856c0700c840c0df2349b2715ea1a07f2667f473e80ff86013ad29"
   },
   "icons/roles/1404_art.png": {
-   "bytes": 231371,
-   "sha256": "a33283f9e3e49021a05bab253598e6418fd3075261a41889258798827eff800d"
+   "bytes": 640008,
+   "sha256": "3fe381d15230c8d79c635da0ce26e741f49a34c7d7dbc4d625bea5e99e2386b9"
   },
   "icons/roles/1404_card.png": {
    "bytes": 55650,
@@ -3118,8 +3118,8 @@
    "sha256": "40dca4a05dada0dc3ba7b1337607b5ffac9b4a3a4f105bfde713c574dfa32d22"
   },
   "icons/roles/1405_art.png": {
-   "bytes": 208050,
-   "sha256": "9f49349f6696130ebbdf1afa6e979db6cf27f61b63ff8c9ca6b1f75bce70d0f8"
+   "bytes": 610159,
+   "sha256": "9432bdee665b22961e7ea1848cce179a02e04f81fc181f983b74872e3d45d2d5"
   },
   "icons/roles/1405_card.png": {
    "bytes": 53037,
@@ -3134,8 +3134,8 @@
    "sha256": "5ae027b52a172f4ed8b72f936a8f2964434eca9d1d8cb8e15d907ae9cb72b2cc"
   },
   "icons/roles/1406_art.png": {
-   "bytes": 180927,
-   "sha256": "596721a34d7027337b537e76051305333345d13b44fb500cca5355da31a82182"
+   "bytes": 523134,
+   "sha256": "a78af9f1273e8f329e4e75c80c090beea7389f0af4caf0dffa15c14ab2109271"
   },
   "icons/roles/1406_card.png": {
    "bytes": 43391,
@@ -3150,8 +3150,8 @@
    "sha256": "1fcb421046b290096efe1d41aeefd56ba5ce9b0dfc702437ddbbc31690749239"
   },
   "icons/roles/1407_art.png": {
-   "bytes": 243221,
-   "sha256": "392cdfac12b26c1bc2bd6726cfab6d5a4cd6aaa0c7eab0925b5552818eaeb9f1"
+   "bytes": 771785,
+   "sha256": "c576eaebaf08af85097beae4990be9febba91296a090813736b4fee1ebbb4ae6"
   },
   "icons/roles/1407_card.png": {
    "bytes": 66045,
@@ -3166,8 +3166,8 @@
    "sha256": "c297625c6f3fdc3ae187bc2d7f4d0dd18d5a89a50a62d4a7a1beaf69a2ee43fe"
   },
   "icons/roles/1409_art.png": {
-   "bytes": 229772,
-   "sha256": "f4d9944e02827417e13d0522f4993439ac4e512b3783e7f8a8db411b44dd3639"
+   "bytes": 643521,
+   "sha256": "52d40e599947c1b5d70032ebecebf794c68a9212cd9210800bd02e52c0be0706"
   },
   "icons/roles/1409_card.png": {
    "bytes": 56257,
@@ -3182,8 +3182,8 @@
    "sha256": "a541c545bc583f384fb42370a805ea35d4be8da20055762f5e5d32ac4063294c"
   },
   "icons/roles/1410_art.png": {
-   "bytes": 264059,
-   "sha256": "44ae0bdaaa3a6116af639a3f6c382330d4d10a0e521da1bee512fcca329ab092"
+   "bytes": 773457,
+   "sha256": "356f7ce913f4575f00e3d3ad50a86c14911e8d63446c1227f6a410322522eecf"
   },
   "icons/roles/1410_card.png": {
    "bytes": 48637,
@@ -3198,8 +3198,8 @@
    "sha256": "a00bfe72e549007b57472c4c870b0d7c8ac4677e08ecffb8715da10276d806d6"
   },
   "icons/roles/1411_art.png": {
-   "bytes": 274330,
-   "sha256": "3c414dae142bd9d06b3020641a67d226f82267b4957e7eb8dfa69866b6874f98"
+   "bytes": 766268,
+   "sha256": "9a249679e8af7c504190046242972fc92788dacfab26d418b571ce6dd99a0855"
   },
   "icons/roles/1411_card.png": {
    "bytes": 52145,
@@ -3214,8 +3214,8 @@
    "sha256": "78bedbf76d9deefc9832d95c974371fb2409cf37a2ed52f70ad42dcc8bbd7e7e"
   },
   "icons/roles/1412_art.png": {
-   "bytes": 241897,
-   "sha256": "67127fc9273fec4e1d4e918b1c67520480d5d5ab1149e5fb89bddca1b06cb6bf"
+   "bytes": 722401,
+   "sha256": "82094c9be1d0f3465fdf34775cb530180a3a8feafa87af46c05d6dc28a23722a"
   },
   "icons/roles/1412_card.png": {
    "bytes": 54913,
@@ -3230,8 +3230,8 @@
    "sha256": "7258c40320f31cfd03e2a247f45fd368ee05af7be1a08b554550e1aa9cf7a931"
   },
   "icons/roles/1413_art.png": {
-   "bytes": 255696,
-   "sha256": "77b04fa84499b96a1a5d6cbff0639b79e457b476980cb6eeb20b069c95911270"
+   "bytes": 742117,
+   "sha256": "f6d5972a7e215f0bd6a2a8111fb330f80f8424bce096cb32be9b613a33d1f632"
   },
   "icons/roles/1413_card.png": {
    "bytes": 58355,
@@ -3246,8 +3246,8 @@
    "sha256": "08759640f3d481674f97df9c4ab641714827b99db9fb3cc95dec6412cd9bdd70"
   },
   "icons/roles/1501_art.png": {
-   "bytes": 180927,
-   "sha256": "596721a34d7027337b537e76051305333345d13b44fb500cca5355da31a82182"
+   "bytes": 523134,
+   "sha256": "a78af9f1273e8f329e4e75c80c090beea7389f0af4caf0dffa15c14ab2109271"
   },
   "icons/roles/1501_card.png": {
    "bytes": 43391,
@@ -3262,8 +3262,8 @@
    "sha256": "1fcb421046b290096efe1d41aeefd56ba5ce9b0dfc702437ddbbc31690749239"
   },
   "icons/roles/1503_art.png": {
-   "bytes": 182280,
-   "sha256": "6d078af89f2dfbefa4955ad6fac22036d6ddd6639700782d57843ff44de9b233"
+   "bytes": 566903,
+   "sha256": "9d76ae1f1d072f16301d6d78eb4e9beeca5c2a10b17f15608fc11255320f5957"
   },
   "icons/roles/1503_card.png": {
    "bytes": 53973,
@@ -3278,8 +3278,8 @@
    "sha256": "d22a6791af74a96edb58e2e32e0f0bf5d33fa0e05f1729309e30a019dff2e4ef"
   },
   "icons/roles/1504_art.png": {
-   "bytes": 207777,
-   "sha256": "07a61c410661a88b3a914dbed430abc31f8a7e84b13aa764342bdcff784292e1"
+   "bytes": 636439,
+   "sha256": "a25443949cf3a88bb6d55a1dd11e6b8ee3e7c6ddfa3627a0590bcf7339b5ae25"
   },
   "icons/roles/1504_card.png": {
    "bytes": 54621,
@@ -3294,8 +3294,8 @@
    "sha256": "86c5a95d6bd70a0e99eb0f60d41451f4fc9e3f3b382c76534e73bc5210a0e399"
   },
   "icons/roles/1505_art.png": {
-   "bytes": 207666,
-   "sha256": "f3625655b19aba94adfc474f12ff30ea65e6863b3c94b94fa8c25ab6696e84f3"
+   "bytes": 637344,
+   "sha256": "fa88df3680a352114d75f997dc938f7fcf8677a696f1fcd75469eb97e7bc5433"
   },
   "icons/roles/1505_card.png": {
    "bytes": 49836,
@@ -3310,8 +3310,8 @@
    "sha256": "3dcd2ce74f4e675bd0f0dacea56af6bdf12be8783a7b6df333cbeb42adee1b2d"
   },
   "icons/roles/1506_art.png": {
-   "bytes": 250249,
-   "sha256": "dc6e2ecaa0b3aeaa41f6babb3c7bb8d40aafb26b983c2d1c575fb807566a7f73"
+   "bytes": 767974,
+   "sha256": "cedf48731f7a9ba5a057da77e6d18725671d32cb175939668314b361e9acc9fb"
   },
   "icons/roles/1506_card.png": {
    "bytes": 50679,
@@ -3326,8 +3326,8 @@
    "sha256": "78aa9ce6503d9210c1b70e0f1353c4d556c8fe8e71723631f99d97e938ca3c9f"
   },
   "icons/roles/1507_art.png": {
-   "bytes": 203632,
-   "sha256": "a42384a7a2835efd091ba4dddf8ad68aa99c293a0cb868ba53e738d81485db17"
+   "bytes": 609376,
+   "sha256": "7d2104dae3446c996516ef48c0a8dbf72730d7410993ca8c2ffd73e79e09a85d"
   },
   "icons/roles/1507_card.png": {
    "bytes": 53849,
@@ -3342,8 +3342,8 @@
    "sha256": "893692eff54b53cc9877b55f96dd82d31ed019620ebe16b7ecfff9f02767cd12"
   },
   "icons/roles/1508_art.png": {
-   "bytes": 206482,
-   "sha256": "78da824e661869c2d83eae594debc62f423d82d75ef5b09aba5d7eb1c4950c03"
+   "bytes": 579529,
+   "sha256": "99f48ad3c971279f7fc1d12c0489539e08892ae68e47524f132bd4115cb87ea8"
   },
   "icons/roles/1508_card.png": {
    "bytes": 40750,
@@ -3358,8 +3358,8 @@
    "sha256": "8a699e2922d64d7920a8db43c264d6b0596d060dee6b5f24fc7f1df5ab05eca3"
   },
   "icons/roles/1509_art.png": {
-   "bytes": 230880,
-   "sha256": "e37b68b05b802db79cb8dc29198785693e1c4be6c40a7e3dfda85ce912002497"
+   "bytes": 680741,
+   "sha256": "02151bfcb4aea87d18dea0eb1c0c741d989e509686d6cc42c0835ebcef657a25"
   },
   "icons/roles/1509_card.png": {
    "bytes": 51308,
@@ -3374,8 +3374,8 @@
    "sha256": "74bff4cdb816c8f87453d999818029549f121c1e70856ac6e943bee048d99935"
   },
   "icons/roles/1510_art.png": {
-   "bytes": 214128,
-   "sha256": "cfaf1f176d443f777a52b92618ea980fc9d6f690b8113e6f8e08f5b58c4e7cbf"
+   "bytes": 607481,
+   "sha256": "15e690441ddb6cf8fd21fde8e6226af5f6495ccbd6b881f7d0bff62f6e3d3589"
   },
   "icons/roles/1510_card.png": {
    "bytes": 40380,
@@ -3390,8 +3390,8 @@
    "sha256": "33d429a78a375246eb29e52c70adedd8e5e5ea9b75b5b955b8c92f591595b48f"
   },
   "icons/roles/1511_art.png": {
-   "bytes": 203197,
-   "sha256": "b4e6d3dbcd55ee798559422b9f26986e642477197180f959082e2f56bc343aab"
+   "bytes": 583368,
+   "sha256": "e9c0b85c7a4a07bbab1845191d73ab59cb7bb9f67275350f82a9d22fa95cb2b0"
   },
   "icons/roles/1511_card.png": {
    "bytes": 42971,
@@ -3406,8 +3406,8 @@
    "sha256": "ed4cdf82eacdcfbf413f9ed1e827ac8dde2ce5c581b817f8c1286878c429a85a"
   },
   "icons/roles/1512_art.png": {
-   "bytes": 282896,
-   "sha256": "a509283776a6aad7209cfc6fae0ab5ee2c29a9976abe0a9097fe9dd50c02f8a2"
+   "bytes": 861657,
+   "sha256": "71f931d611731277c9bf0b28d708896a617d88624430602cbfa0f677c31bbd91"
   },
   "icons/roles/1512_card.png": {
    "bytes": 54385,
@@ -3422,8 +3422,8 @@
    "sha256": "743094b81c96ce5fa4be8c9bb6356880207c9b9edb8e27790e0a4487ceb1a7d3"
   },
   "icons/roles/1513_art.png": {
-   "bytes": 239726,
-   "sha256": "82fff5d8c06afe5719e79daebe7933cf041c48c1d998d3c8dcce45c46b055102"
+   "bytes": 710277,
+   "sha256": "f2422af673f5a0c62e1f0f86d829a99c517cd8f8011ea0abcdc43f73700e1c17"
   },
   "icons/roles/1513_card.png": {
    "bytes": 62790,
@@ -3438,8 +3438,8 @@
    "sha256": "931a08277722d3994c1b560714e723457280a92f7ffd7de4260c7e036b749024"
   },
   "icons/roles/1601_art.png": {
-   "bytes": 190323,
-   "sha256": "e0966aa2a61433c2b37d0984f34055c8669df416f0090c1c5ffbcb03c22abe4d"
+   "bytes": 573008,
+   "sha256": "6a50b3eb605e278f4cc390e27e115454c8140a9d514e0f489d209a6fbffbae80"
   },
   "icons/roles/1601_card.png": {
    "bytes": 55378,
@@ -3454,8 +3454,8 @@
    "sha256": "e6449c5d05a3bda19d4b1e3c4349bc342afcacf6a1edb34928353336b2795d39"
   },
   "icons/roles/1602_art.png": {
-   "bytes": 173970,
-   "sha256": "9d6f408a8f40c431ee55bd4112245b8e59762cdf76b750fbeb411d7b284b0127"
+   "bytes": 534846,
+   "sha256": "bb89ca5d5082c819f172f11b83ca732c8d3d4870ae5ab4cd2b3eaf3ce4fa6e79"
   },
   "icons/roles/1602_card.png": {
    "bytes": 53733,
@@ -3470,8 +3470,8 @@
    "sha256": "7a42765679185a70129e22fc35135efd2f1095e0d8689457c65281f419f5c681"
   },
   "icons/roles/1603_art.png": {
-   "bytes": 206251,
-   "sha256": "b175e70750d42c3bc519b129017e0c90cdd45a5d540f262d54aaf3e12da698ea"
+   "bytes": 628500,
+   "sha256": "81cda184fd34c56adbc37368526f89f1e631c1af4f208aedf935c06a39b0f1a5"
   },
   "icons/roles/1603_card.png": {
    "bytes": 53753,
@@ -3486,8 +3486,8 @@
    "sha256": "d4bbae7bdd993bce8fa1355adc7a9ab5736f815fccfe37e3941036cfc194ac83"
   },
   "icons/roles/1604_art.png": {
-   "bytes": 138710,
-   "sha256": "5a1269d1fe0a4715f8f65600c733c6d7a0a8dd95937df9ed332135fc26d9b3bd"
+   "bytes": 421212,
+   "sha256": "71ef721fd7f3885d5238b85d9a24e600c6bf0f65313db3bfbafed3e9ee9547a9"
   },
   "icons/roles/1604_card.png": {
    "bytes": 47822,
@@ -3502,8 +3502,8 @@
    "sha256": "5824be8cb2588d93e1b1f716879ab1d983c72b8aaf78de7000e8a399f6b2c822"
   },
   "icons/roles/1606_art.png": {
-   "bytes": 233663,
-   "sha256": "749ad774aff6cf90955c50abeb5e341f1c0bc8899a4139e20b9b4c1cc698208c"
+   "bytes": 714935,
+   "sha256": "abbab4691d3f6c53ebad5202f5981b5a4f0aa748a832b8a6f78b953aa4bf7f9a"
   },
   "icons/roles/1606_card.png": {
    "bytes": 50662,
@@ -3518,8 +3518,8 @@
    "sha256": "c865681f95e0bd7b75a337737b7d2b18e4e6f3fd950ea64b3491a81bd6166ef6"
   },
   "icons/roles/1607_art.png": {
-   "bytes": 223031,
-   "sha256": "cf7b47a74d5e449249cf6f3f2fc76dcf1d7b722a4a3a3c9da4e2a9f04de0adf4"
+   "bytes": 670415,
+   "sha256": "1b7cff2f45b677ad38e396929aad6189d41dfc342ea1b9ed978e5860d11ef992"
   },
   "icons/roles/1607_card.png": {
    "bytes": 55437,
@@ -3534,8 +3534,8 @@
    "sha256": "1e487985431de5162c9d976d0a33e328dc2d06f84739ce0dbaf2559811e142ec"
   },
   "icons/roles/1608_art.png": {
-   "bytes": 190087,
-   "sha256": "1471109826566518fd981864e3c9499d9e48aa5a0694d3722fd9da6de65f2953"
+   "bytes": 547214,
+   "sha256": "95180c7397e2548ac564544544215535a9cc9ddf18b1e67343da1e384b362fca"
   },
   "icons/roles/1608_card.png": {
    "bytes": 38091,
@@ -3550,8 +3550,8 @@
    "sha256": "f52e2d1c6502384758aaeaf69ef6884b694cfae0879203fccce40c009ae92009"
   },
   "icons/roles/1610_art.png": {
-   "bytes": 290533,
-   "sha256": "1ad75a7a42219fdc8eb5e6ec71ef03bf01ceb6660f73c4a995eabe86d8c7d9fa"
+   "bytes": 916946,
+   "sha256": "0b3b2feae1f5db6f2daea07ff3fc4ee3931f68c67e62c064c9e8c3106873b0e4"
   },
   "icons/roles/1610_card.png": {
    "bytes": 54219,
